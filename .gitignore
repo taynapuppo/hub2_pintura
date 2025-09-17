@@ -1,0 +1,21 @@
+# Ambientes virtuais
+venv/
+.venv/
+projeto_aguia/
+
+# Cache e temporários
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+.ipynb_checkpoints/
+.pytest_cache/
+logs/
+
+# Configs locais
+*.env
+.DS_Store
+
+Modelo/
